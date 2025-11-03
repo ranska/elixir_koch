@@ -1,0 +1,1 @@
+Il s'agit d'un projet débutant Elixir du point de vue d'un Rubyiste et qu'il faut parler en français.
